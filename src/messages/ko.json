@@ -1,0 +1,81 @@
+{
+  "common": {
+    "companyName": "우양신소재",
+    "learnMore": "자세히 보기",
+    "contactUs": "문의하기",
+    "viewAll": "전체보기"
+  },
+  "nav": {
+    "home": "홈",
+    "about": "회사소개",
+    "products": "제품소개",
+    "technology": "기술력",
+    "certification": "인증/품질",
+    "news": "고객지원",
+    "contact": "연락처"
+  },
+  "hero": {
+    "title": "현장의 문제 해결사\n복합 신소재 전문 기업",
+    "subtitle": "1994년 창립 이래, 현장의 목소리에 귀 기울여\n원스톱 솔루션이 가능한 복합 신소재 전문 회사"
+  },
+  "products": {
+    "title": "제품소개",
+    "subtitle": "다양한 산업 분야에 최적화된 맞춤형 소재 솔루션",
+    "categories": {
+      "industrial-hose": {
+        "name": "산업용호스 및 벨로우즈",
+        "description": "고온용, 배기가스용, 정전기방지용, 집진기용, 내화학용 등"
+      },
+      "medical-hose": {
+        "name": "메디칼호스",
+        "description": "의료기기 케이블 보호용 특수 호스"
+      },
+      "industrial-fiber": {
+        "name": "산업용섬유",
+        "description": "실리카, 아라미드, 탄소섬유, 유리섬유, PTFE 등"
+      },
+      "engineering-plastic": {
+        "name": "엔지니어링 플라스틱",
+        "description": "고기능성 엔지니어링 플라스틱 소재"
+      },
+      "industrial-belt": {
+        "name": "산업용벨트",
+        "description": "다양한 산업 환경에 적합한 특수 벨트"
+      },
+      "cable-pod": {
+        "name": "무분진 케이블포드",
+        "description": "반도체 클린룸 전선 보호 및 먼지 방지용"
+      },
+      "cfrp": {
+        "name": "CFRP / 플라스틱 가공",
+        "description": "탄소섬유강화플라스틱 및 정밀 가공"
+      },
+      "composite": {
+        "name": "복합소재응용품",
+        "description": "다양한 복합소재를 활용한 맞춤형 제품"
+      }
+    }
+  },
+  "trust": {
+    "title": "신뢰할 수 있는 파트너",
+    "experience": "30년+",
+    "experienceLabel": "업력",
+    "clients": "500+",
+    "clientsLabel": "거래 기업",
+    "products": "1000+",
+    "productsLabel": "제품 라인업"
+  },
+  "cta": {
+    "title": "맞춤형 솔루션이 필요하신가요?",
+    "subtitle": "현장의 문제 해결사, 우양신소재가 최적의 솔루션을 제안합니다.",
+    "button": "문의하기"
+  },
+  "footer": {
+    "companyInfo": "우양신소재",
+    "address": "경북 구미시 테크노중앙대로2길 59",
+    "phone": "054-476-3100",
+    "fax": "054-476-3104",
+    "email": "info@iwooyang.com",
+    "copyright": "© 2024 우양신소재. All rights reserved."
+  }
+}

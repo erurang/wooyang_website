@@ -1,0 +1,158 @@
+[00:00:00.805] Server  WARN     ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+[00:00:00.873] Server  LOG      ✓ Ready in 663ms
+[00:00:25.588] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:34.195] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:35.114] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:37.094] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:49.303] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:50.110] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:25.179] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:26.809] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:28.101] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:28.853] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:08:14.670] Server  LOG      ✓ Compiled in 84ms
+[00:08:21.749] Server  LOG      ✓ Compiled in 137ms
+[00:09:56.856] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:10:14.754] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:10:15.634] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:10:24.254] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:10:25.752] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:10:37.378] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[00:14:18.823] Server  LOG      ✓ Compiled in 22ms
+[00:14:56.891] Server  LOG      ✓ Compiled in 133ms
+[00:15:24.607] Server  LOG      ✓ Compiled in 158ms
+[00:15:54.721] Server  LOG      ✓ Compiled in 59ms
+[00:16:23.658] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:23:11.183] Server  LOG      ✓ Compiled in 162ms
+[00:23:34.893] Server  LOG      ✓ Compiled in 132ms
+[00:24:07.907] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:24:09.200] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:27:37.599] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:27:38.414] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:28:58.849] Server  LOG      ✓ Compiled in 119ms
+[00:29:13.698] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[00:29:24.707] Server  LOG      ✓ Compiled in 83ms
+[00:29:37.815] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:54:53.828] Server  LOG      ✓ Compiled in 106ms
+[00:58:25.436] Server  LOG      ✓ Compiled in 69ms
+[00:58:58.815] Server  LOG      ✓ Compiled in 49ms
+[00:59:08.592] Server  LOG      ✓ Compiled in 55ms
+[00:59:26.550] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:03:11.727] Server  LOG      ✓ Compiled in 93ms
+[01:04:08.104] Server  LOG      ✓ Compiled in 56ms
+[01:05:29.607] Server  WARN     ⚠ The "images.domains" configuration is deprecated. Please use "images.remotePatterns" configuration instead.
+[01:05:29.740] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/samsung.png" "received" null
+[01:05:29.756] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/lg.png" "received" null
+[01:05:29.761] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/sk.png" "received" null
+[01:05:29.777] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/hanwha.png" "received" null
+[01:05:29.785] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/toray.png" "received" null
+[01:05:29.820] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/heller.png" "received" null
+[01:05:29.826] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/ts2020.png" "received" null
+[01:05:31.581] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/samsung.png" "received" null
+[01:05:31.581] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/lg.png" "received" null
+[01:05:31.583] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/sk.png" "received" null
+[01:05:31.583] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/hanwha.png" "received" null
+[01:05:31.584] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/toray.png" "received" null
+[01:05:31.586] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/heller.png" "received" null
+[01:05:31.600] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[01:05:31.602] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/ts2020.png" "received" null
+[01:05:33.620] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/samsung.png" "received" null
+[01:05:33.620] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/lg.png" "received" null
+[01:05:33.620] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/sk.png" "received" null
+[01:05:33.620] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/hanwha.png" "received" null
+[01:05:33.625] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/toray.png" "received" null
+[01:05:33.625] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/heller.png" "received" null
+[01:05:33.643] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/ts2020.png" "received" null
+[01:05:54.548] Server  LOG      ✓ Compiled in 45ms
+[01:06:25.926] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:06:25.973] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/lg.png" "received" null
+[01:06:25.980] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/sk.png" "received" null
+[01:06:25.981] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/hanwha.png" "received" null
+[01:06:25.995] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/toray.png" "received" null
+[01:06:26.009] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/heller.png" "received" null
+[01:06:26.020] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/ts2020.png" "received" null
+[01:06:26.169] Browser WARN    Image with src "/images/clients/lg.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:06:26.169] Browser WARN    Image with src "/images/clients/sk.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:06:26.169] Browser WARN    Image with src "/images/clients/hanwha.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:06:26.169] Browser WARN    Image with src "/images/clients/toray.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:06:26.169] Browser WARN    Image with src "/images/clients/heller.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:06:26.169] Browser WARN    Image with src "/images/clients/ts2020.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:06:26.169] Browser WARN    Image with src "/images/clients/samsung.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:11:20.587] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/hanwha.png" "received" null
+[01:11:20.588] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/lg.png" "received" null
+[01:11:20.588] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/sk.png" "received" null
+[01:11:20.593] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/heller.png" "received" null
+[01:11:20.596] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/ts2020.png" "received" null
+[01:11:20.711] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/lg.png" "received" null
+[01:11:20.720] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/sk.png" "received" null
+[01:11:20.720] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/hanwha.png" "received" null
+[01:11:20.720] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/heller.png" "received" null
+[01:11:20.721] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/ts2020.png" "received" null
+[01:11:20.915] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/sk.png" "received" null
+[01:11:20.916] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/hanwha.png" "received" null
+[01:11:20.916] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/heller.png" "received" null
+[01:11:20.916] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/lg.png" "received" null
+[01:11:20.917] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/ts2020.png" "received" null
+[01:11:25.087] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/lg.png" "received" null
+[01:11:25.088] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/sk.png" "received" null
+[01:11:25.105] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/hanwha.png" "received" null
+[01:11:25.113] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/heller.png" "received" null
+[01:11:25.113] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/ts2020.png" "received" null
+[01:15:08.155] Server  LOG      ✓ Compiled in 166ms
+[01:15:08.267] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/products/industrial-hose.png" "received" null
+[01:15:08.283] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/products/medical-hose.png" "received" null
+[01:15:08.287] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/products/industrial-fiber.png" "received" null
+[01:15:08.316] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/products/engineering-plastic.png" "received" null
+[01:15:08.332] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/products/industrial-belt.png" "received" null
+[01:15:08.337] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/products/cable-pod.png" "received" null
+[01:15:08.378] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/products/composite.png" "received" null
+[01:15:08.380] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/products/cfrp.png" "received" null
+[01:17:16.465] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/products/composite.png" "received" null
+[01:17:16.466] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/products/engineering-plastic.png" "received" null
+[01:17:16.466] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/products/industrial-fiber.png" "received" null
+[01:17:16.475] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/products/medical-hose.png" "received" null
+[01:17:16.521] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:17:16.521] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/products/industrial-belt.png" "received" null
+[01:17:16.522] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/products/cfrp.png" "received" null
+[01:17:16.522] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/products/industrial-hose.png" "received" null
+[01:17:16.561] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/lg.png" "received" null
+[01:17:16.562] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/sk.png" "received" null
+[01:17:16.599] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/heller.png" "received" null
+[01:17:16.603] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/images/clients/ts2020.png" "received" null
+[01:17:16.839] Browser WARN    Image with src "/images/clients/lg.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:17:16.839] Browser WARN    Image with src "/images/clients/sk.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:17:16.839] Browser WARN    Image with src "/images/clients/heller.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:17:16.839] Browser WARN    Image with src "/images/clients/ts2020.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:17:16.839] Browser WARN    Image with src "/images/products/industrial-hose.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:17:16.839] Browser WARN    Image with src "/images/products/medical-hose.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:17:16.839] Browser WARN    Image with src "/images/products/industrial-fiber.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:17:16.839] Browser WARN    Image with src "/images/products/engineering-plastic.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:17:16.839] Browser WARN    Image with src "/images/products/industrial-belt.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:17:16.839] Browser WARN    Image with src "/images/products/cfrp.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:17:16.839] Browser WARN    Image with src "/images/products/composite.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:17:16.839] Browser WARN    Image with src "/images/clients/samsung.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:17:16.839] Browser WARN    Image with src "/images/clients/toray.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:17:16.839] Browser WARN    Image with src "/images/clients/hanwha.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:17:16.839] Browser WARN    Image with src "/images/products/cable-pod.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:17:17.650] Browser WARN    Image with src "/images/products/cable-pod.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[01:18:13.496] Server  LOG      ✓ Compiled in 118ms
+[01:18:24.783] Server  LOG      ✓ Compiled in 140ms
+[01:19:41.183] Server  LOG      ✓ Compiled in 82ms
+[01:21:54.119] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:21:55.178] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:21:55.357] Browser WARN    Image with src "/images/clients/lg.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:21:55.357] Browser WARN    Image with src "/images/clients/sk.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:21:55.357] Browser WARN    Image with src "/images/clients/heller.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:21:55.357] Browser WARN    Image with src "/images/clients/ts2020.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:21:55.357] Browser WARN    Image with src "/images/products/industrial-hose.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:21:55.357] Browser WARN    Image with src "/images/products/medical-hose.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:21:55.357] Browser WARN    Image with src "/images/products/industrial-fiber.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:21:55.357] Browser WARN    Image with src "/images/products/engineering-plastic.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:21:55.357] Browser WARN    Image with src "/images/products/industrial-belt.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:21:55.357] Browser WARN    Image with src "/images/products/cfrp.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:21:55.357] Browser WARN    Image with src "/images/products/composite.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:21:55.357] Browser WARN    Image with src "/images/clients/samsung.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:21:55.357] Browser WARN    Image with src "/images/clients/hanwha.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:21:55.357] Browser WARN    Image with src "/images/clients/toray.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:21:55.357] Browser WARN    Image with src "/images/products/cable-pod.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes

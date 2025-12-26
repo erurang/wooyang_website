@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/erurang/Desktop/coding/01_wooyang_website_ver2/src/app/layout.tsx"],"sourcesContent":["import type { Metadata } from \"next\";\nimport \"./globals.css\";\n\nexport const metadata: Metadata = {\n  title: {\n    default: \"우양신소재 | Wooyang Advanced Materials\",\n    template: \"%s | 우양신소재\",\n  },\n  description:\n    \"산업용 호스, 특수 섬유, 반도체 소재 전문 기업. 30년 이상의 기술력으로 최적의 솔루션을 제공합니다.\",\n};\n\nexport default function RootLayout({\n  children,\n}: Readonly<{\n  children: React.ReactNode;\n}>) {\n  return children;\n}\n"],"names":[],"mappings":";;;;;;;AAGO,MAAM,WAAqB;IAChC,OAAO;QACL,SAAS;QACT,UAAU;IACZ;IACA,aACE;AACJ;AAEe,SAAS,WAAW,EACjC,QAAQ,EAGR;IACA,OAAO;AACT"}}]
+}
